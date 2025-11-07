@@ -1,0 +1,13 @@
+# Node
+node_modules/
+
+# Env files
+backend/.env
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
